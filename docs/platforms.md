@@ -23,6 +23,7 @@
 
 - **只缺开店号码** → [电商云号](https://yh.duoxiaotui.com/)
 - **多店登录怕关联** → [无痕多开浏览器](https://yh.duoxiaotui.com/browser)
+- **需要一店一机、独立公网 IP 的独立电脑环境** → [店群云桌面（云电脑）](https://yh.duoxiaotui.com/#cloud-desktop)
 - **企业店对公提现 / 分账** → [电商虚拟公户](https://yh.duoxiaotui.com/virtual-account)
 - **海外产品进中国** → [English Services](https://yh.duoxiaotui.com/en)
 

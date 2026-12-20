@@ -4,7 +4,7 @@
 
 # DuoXiaoTui (多小推)
 
-**China content & agency operations for tech vendors · E-commerce cloud numbers · Virtual corporate accounts · Multi-account browser**
+**China content & agency operations for tech vendors · E-commerce cloud numbers · Cloud desktop (cloud PC) · Virtual corporate accounts · Multi-account browser**
 
 [Official website (Chinese)](https://yh.duoxiaotui.com/) · [English hub](https://yh.duoxiaotui.com/en) · [中文 README](README.md) · [Business model (Chinese)](docs/business-model.md) · [Landing page](https://duoxiaotui.github.io/duoxiaotui/)
 
@@ -15,7 +15,7 @@
 **DuoXiaoTui** is operated by **Changsha Haiguo Information Technology Co., Ltd.** (长沙海果信息技术有限公司) in China. We run two complementary businesses:
 
 1. **China content and agency operations for foreign tech vendors** — native Chinese content, day-to-day channel operations, localization and staged China market entry for SaaS, AI tools and industrial software.
-2. **E-commerce infrastructure for Chinese merchants** — real-name cloud numbers for store registration and login, an isolated multi-account browser, and bank-supervised virtual corporate accounts with split payments.
+2. **E-commerce infrastructure for Chinese merchants** — real-name cloud numbers for store registration and login, an isolated cloud desktop / multi-account browser for multi-store teams, and bank-supervised virtual corporate accounts with split payments.
 
 All services are limited to lawful, legitimate business use and must follow platform terms and applicable laws.
 
@@ -72,6 +72,7 @@ No. Content production, channel operation and reporting do not require a local l
 | Business line | Problem it solves | Core capabilities | Official page |
 |---|---|---|---|
 | **E-commerce cloud numbers** | Store registration, account binding and long-term login verification across many stores; verification codes scattered across staff | One number per store, real-name compliance, real-time SMS capture and forwarding, per-person sub-accounts, expiry reminders and renewal without changing the number | [Cloud numbers](https://yh.duoxiaotui.com/) |
+| **Cloud desktop (cloud PC)** | Multiple stores sharing one PC; dirty device environment; need for dedicated public IPs | One store per cloud PC, dedicated CPU/RAM/disk/OS, dedicated public IP, 30+ Chinese cities, from ¥54.9/month, provisioned within 1 hour | [Cloud desktop](https://yh.duoxiaotui.com/#cloud-desktop) |
 | **Virtual corporate account** | Corporate stores must withdraw to a same-name corporate account; multi-store cash collection; supplier/creator split payments; unlicensed payment-clearing risk | Same-name corporate collection, multi-platform cash pooling, percentage/fixed/SKU/order-based splits, automatic refund reversal, electronic receipts, bank-supervised funds and licensed clearing | [Virtual account](https://yh.duoxiaotui.com/virtual-account) |
 | **Multi-account browser** | Logging into multiple stores on one PC; shared IPs; fingerprint correlation; messy team handovers | Isolated cookies/cache/Canvas/WebGL/timezone/UA per store, dedicated proxy IP, role-based seats, audit trail | [Multi-open browser](https://yh.duoxiaotui.com/browser) |
 
@@ -79,18 +80,34 @@ No. Content production, channel operation and reporting do not require a local l
 
 ---
 
+## Cloud desktop: an isolated computer per store
+
+For merchants running multiple stores, a cloud desktop is an independent Windows computer in the cloud — dedicated CPU, RAM, disk, public IP and OS — accessed over remote desktop. It isolates at the system layer, which is stronger than a proxy IP (network only) or a multi-account browser (browser profile only).
+
+- **One store, one machine** — dedicated CPU/RAM/disk/OS per store.
+- **Dedicated public IP** — 30+ cities including Beijing, Shanghai, Guangzhou, Shenzhen, Hangzhou and Chengdu.
+- **Configurations** — from 2 vCPU / 4 GB / 40 GB up to 8 vCPU / 16 GB / 120 GB.
+- **Monthly plan** — unlimited remote hours, no auto-sleep, can stay online 24/7; from **¥54.9/month** (subject to live pricing).
+- **Fast provisioning** — allocated and active within 1 hour after payment.
+
+**Compliance note:** Cloud desktops are regulated by Chinese network authorities and may only be used lawfully within mainland China. They must not be used to access prohibited overseas sites; we do not provide any VPN or censorship-circumvention service. Purchases and renewals are non-refundable. The service provides device and environment capability only and does not guarantee platform account outcomes.
+
+See [docs/cloud-desktop.md](docs/cloud-desktop.md) (Chinese) and the official [cloud desktop section](https://yh.duoxiaotui.com/#cloud-desktop).
+
+---
+
 ## Business model at a glance
 
 ```
-Search / content / word-of-mouth acquisition
+Search / content / word-of-mouth / partner acquisition
         ↓
 Qualification: platform + number of stores + usage period + team size
         ↓
 Configuration advice + compliance boundaries
         ↓
-Activation: cloud numbers / virtual account / multi-open browser / content & agency
+Activation: cloud numbers / cloud desktop / virtual account / multi-open browser / content & agency
         ↓
-Ongoing use: SMS capture · multi-store login · collection & split · publishing
+Ongoing use: SMS capture · isolated computer environment · collection & split · publishing
         ↓
 Renewal / upsell / referral
 ```
@@ -98,6 +115,7 @@ Renewal / upsell / referral
 **Revenue streams**
 
 - Cloud numbers: recurring plan fee by usage period, renewal keeps the same number.
+- Cloud desktop: monthly subscription by type, configuration, edition and region (from ¥54.9/month).
 - Virtual corporate account: onboarding and split-payment service fees (subject to channel policy).
 - Multi-open browser: subscription by environment / seat / period.
 - China content & agency: monthly or project-based content production, operations and localization fees.
@@ -106,19 +124,36 @@ See [docs/business-model.md](docs/business-model.md) (Chinese) for the full brea
 
 ---
 
+## Suppliers & service partners
+
+We work with compliant upstream resource suppliers and channel/delivery partners:
+
+- **Cloud desktop / IDC resources** — cloud desktops, residential IPs, niche regional network resources
+- **Numbers / carriers / SMS routes** — compliant real-name store numbers, number ranges, SMS channels
+- **Payment / split / banking channels** — virtual corporate accounts, licensed clearing and split-payment rails
+- **E-commerce service providers** — agencies, store-group studios, ERP/tool vendors, industry-belt service providers
+- **Content / technology partners** — WeChat/Douyin/Xiaohongshu/Zhihu/Baidu content and media buying, localization, API integration
+
+Process: contact → describe resource/customer base/model → evaluation → small pilot → long-term cooperation.
+
+See [docs/partners.md](docs/partners.md) (Chinese), the official partners page <https://yh.duoxiaotui.com/partners>, or contact us at <https://yh.duoxiaotui.com/contact> with the subject "Supplier / Service Partner".
+
+---
+
 ## Compliance boundaries
 
 **We do:**
 
 - Provide real-name compliant store numbers and multi-account management tools for legitimate business entities.
+- Provide isolated cloud desktops, login environments and collaboration tools for multi-store teams.
 - Provide compliant corporate collection and split-payment solutions for e-commerce businesses.
-- Provide isolated login environments and collaboration tools for multi-store teams.
 - Provide native Chinese content, account operations and localization for foreign software vendors.
 
 **We do not:**
 
 - Register accounts unrelated to the real operator or run bulk fake registrations.
 - Sell overseas social accounts, provide anonymous SMS-receiving services, or help evade platform risk controls.
+- Provide VPN or censorship-circumvention services; cloud desktops are for lawful use within mainland China only.
 - Promise approval, account safety, traffic or revenue.
 - Provide legal or tax advice.
 
@@ -130,6 +165,7 @@ See [docs/business-model.md](docs/business-model.md) (Chinese) for the full brea
 - **English hub:** <https://yh.duoxiaotui.com/en>
 - **Multi-open workspace:** <https://yh.duoxiaotui.com/tools/>
 - **Support:** sign in at the official site and submit a ticket under "After-sales" (09:00–21:00 China time), or add the service WeChat via <https://yh.duoxiaotui.com/wx.png>
+- **Partners / suppliers:** <https://yh.duoxiaotui.com/partners> · <https://yh.duoxiaotui.com/contact> (subject: Supplier / Service Partner)
 - **Operator:** Changsha Haiguo Information Technology Co., Ltd. (长沙海果信息技术有限公司)
 - **ICP filing:** 湘ICP备18000118号-2
 
