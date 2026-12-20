@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duoxiaotui.github.io/duoxiaotui/sitemap.xml
