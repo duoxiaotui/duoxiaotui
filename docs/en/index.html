@@ -99,7 +99,10 @@
       .hero{padding:46px 0 26px}
       .flow{grid-template-columns:1fr}
     }
-      .lang{font-size:13px; color:var(--muted); border:1px solid var(--line); padding:7px 12px; border-radius:9px}
+      .lang{font-size:13px; color:var(--muted); border:1px solid var(--line); padding:7px 12px; border-radius:9px; white-space:nowrap}
+    .nav .links a{white-space:nowrap}
+    .nav .btn{white-space:nowrap}
+    @media (max-width:1240px){ .nav .links{display:none} }
     .lang:hover{color:#fff; background:rgba(255,255,255,.06)}
     .eyebrow{font-size:12.5px; letter-spacing:.12em; text-transform:uppercase; color:#7fb0ff; font-weight:700; margin:0 0 6px}
   </style>
