@@ -1,80 +1,56 @@
 <div align="center">
-  <img src="assets/og-share.png" alt="DuoXiaoTui — China content, agency operations and e-commerce infrastructure" width="100%" />
+  <img src="assets/og-share.png" alt="DuoXiaoTui — China market entry & e-commerce infrastructure" width="100%" />
 </div>
 
 # DuoXiaoTui (多小推)
 
-**China content & agency operations for tech vendors · E-commerce cloud numbers · Cloud desktop (cloud PC) · Virtual corporate accounts · Multi-account browser**
+**China market entry & e-commerce infrastructure — one bilingual partner for doing business in China.**
 
-[Official website (Chinese)](https://yh.duoxiaotui.com/) · [English hub](https://yh.duoxiaotui.com/en) · [中文 README](README.md) · [Business model (Chinese)](docs/business-model.md) · [Landing page](https://duoxiaotui.github.io/duoxiaotui/)
+[English](README.en.md) · [中文 README](README.md) · [完整中文版](README.zh-CN.md) · [Official site](https://yh.duoxiaotui.com/) · [English hub](https://yh.duoxiaotui.com/en) · [English landing page](https://duoxiaotui.github.io/duoxiaotui/en/) · [Landing page 中文](https://duoxiaotui.github.io/duoxiaotui/)
 
 ---
 
 ## Who we are
 
-**DuoXiaoTui** is operated by **Changsha Haiguo Information Technology Co., Ltd.** (长沙海果信息技术有限公司) in China. We run two complementary businesses:
+**DuoXiaoTui (多小推)** is operated by **Changsha Haiguo Information Technology Co., Ltd.** (长沙海果信息技术有限公司) in China. We run a bilingual China-services platform with two tracks:
 
-1. **China content and agency operations for foreign tech vendors** — native Chinese content, day-to-day channel operations, localization and staged China market entry for SaaS, AI tools and industrial software.
-2. **E-commerce infrastructure for Chinese merchants** — real-name cloud numbers for store registration and login, an isolated cloud desktop / multi-account browser for multi-store teams, and bank-supervised virtual corporate accounts with split payments.
+1. **China market entry for foreign tech companies** — native Chinese content, day-to-day channel operations, localization and a staged market-entry path for SaaS, AI tools and industrial software, planned and reported in English.
+2. **E-commerce infrastructure for China-based sellers** — real-name cloud numbers for store registration and login, cloud desktops and a multi-account browser for isolated multi-store environments, and bank-supervised virtual corporate accounts with split payments.
 
 All services are limited to lawful, legitimate business use and must follow platform terms and applicable laws.
 
 ---
 
-## For foreign SaaS, AI and industrial software vendors
+## How we make doing business in China easier
 
-### Three things we do
+Foreign teams usually get stuck on the same four things. Each has a practical answer here:
 
-- **Native Chinese content** — WeChat articles, Douyin short-video scripts, Zhihu technical answers, Xiaohongshu notes and landing copy written from a Chinese brief, not translated from English. Terminology is mapped to what your buyers actually search for.
-- **China agency operations** — publishing cadence, comment and message triage, follower questions, lead routing and monthly bilingual reporting. You keep full ownership of every account; we take the operational load.
-- **Localization and market entry** — UI and documentation localization, plus a staged path into the market that tests demand before you commit to an entity or a local team.
+| What selling in China requires | Why it is hard for foreign teams | What DuoXiaoTui provides |
+|---|---|---|
+| Register and verify a store on Pinduoduo, Douyin (Doudian), Taobao/Tmall, JD, Kuaishou or Xiaohongshu | Each store needs a real-name Chinese mobile number that stays with the store, receives verification codes and can be renewed | **Cloud numbers**: one number per store, real-name compliant, central SMS capture and forwarding, per-person sub-accounts, renewal keeps the same number |
+| Run several stores without cross-contamination | Platforms look at device, IP and browser fingerprints — one shared PC links every store | **Cloud desktop** (one store per cloud PC, dedicated public IP, 30+ cities) and **multi-account browser** (isolated profiles and proxies) |
+| Withdraw and split revenue compliantly | Corporate stores must withdraw to a same-name corporate account; multi-party splits must be licensed | **Virtual corporate account**: same-name collection, multi-platform pooling, rule-based splits, bank-supervised funds and licensed clearing |
+| Reach Chinese buyers in their own language | Buyers search and buy on WeChat, Douyin, Xiaohongshu, Zhihu and Baidu — not Google | **Native Chinese content and agency operations**: WeChat Official Accounts, Douyin, Xiaohongshu, Zhihu, Bilibili, Baidu; localization; English monthly reports |
+| Enter without committing to a local entity yet | Setting up a China entity takes time and money before demand is validated | Content, operations, reporting and infrastructure support do not require a China entity; **you keep full ownership of every account** |
 
-### Channels we work on
+**Who we work with:**
 
-WeChat (微信) · Douyin (抖音) · Xiaohongshu (小红书) · Zhihu (知乎) · Bilibili (B站) · Baidu (百度)
-
-Channels are chosen per product, not applied as a checklist. Infrastructure and developer tools concentrate on Zhihu and technical communities; design and collaboration tools work on Xiaohongshu; industrial software is closer to WeChat and search; consumer-facing AI tools often start on Douyin.
-
-### How we work
-
-1. **Brief** — you describe the product, the buyer and the outcome. We reply within one business day.
-2. **Audit** — we check existing accounts, content and search visibility, and say plainly what is missing.
-3. **Plan** — channels, cadence, deliverables and measurement, in writing and in English.
-4. **Run** — production, publishing and operation on an agreed cadence, with a monthly bilingual report.
-
-### Constraints we work under
-
-- We do not buy followers or engagement, and we do not publish volume for its own sake.
-- We do not resell accounts, phone numbers or verification shortcuts, and we do not advise on evading platform rules.
-- We do not promise a ranking position or a lead count we cannot control.
-- We do not give legal or tax advice. Where a decision needs counsel, we say so.
-- We do not invent case studies. If we have not done something, we say we have not.
-
-### Do we need a China entity to start?
-
-No. Content production, channel operation and reporting do not require a local legal entity. An entity becomes relevant for RMB invoicing, local contracts, local hiring or certain data handling — decisions that come later and involve your own counsel.
-
-**Read more:**
-
-- [China Content Marketing Agency](docs/en/china-content-marketing-agency.md)
-- [China Market Entry for SaaS](docs/en/china-market-entry.md)
-- [Official English hub](https://yh.duoxiaotui.com/en)
-- [WeChat Official Account Marketing](https://yh.duoxiaotui.com/en/wechat-official-account-marketing)
-- [Douyin Marketing for B2B Software](https://yh.duoxiaotui.com/en/douyin-marketing-for-b2b-software)
-- [Xiaohongshu for B2B & Tech](https://yh.duoxiaotui.com/en/xiaohongshu-for-b2b-software)
-- [Zhihu & Baidu Search Visibility](https://yh.duoxiaotui.com/en/zhihu-and-baidu-for-saas)
-- [Localization for Industrial Software](https://yh.duoxiaotui.com/en/china-localization-industrial-software)
+- **Foreign SaaS, AI, industrial-software and consumer-tech vendors** entering China — from first Chinese content to an operating channel presence.
+- **Foreign brands, sellers, agencies and sourcing teams** who want to sell into China or plug into Chinese e-commerce operations — infrastructure plus local delivery.
+- **Chinese e-commerce sellers** running multi-store operations who need numbers, isolated environments and payment rails in one place.
+- **Suppliers and service partners** — cloud/IDC capacity, numbers and SMS routes, payment rails, agencies and channel partners.
 
 ---
 
-## E-commerce infrastructure for Chinese merchants
+## Five business lines
 
 | Business line | Problem it solves | Core capabilities | Official page |
 |---|---|---|---|
 | **E-commerce cloud numbers** | Store registration, account binding and long-term login verification across many stores; verification codes scattered across staff | One number per store, real-name compliance, real-time SMS capture and forwarding, per-person sub-accounts, expiry reminders and renewal without changing the number | [Cloud numbers](https://yh.duoxiaotui.com/) |
-| **Cloud desktop (cloud PC)** | Multiple stores sharing one PC; dirty device environment; need for dedicated public IPs | One store per cloud PC, dedicated CPU/RAM/disk/OS, dedicated public IP, 30+ Chinese cities, from ¥54.9/month, provisioned within 1 hour | [Cloud desktop](https://yh.duoxiaotui.com/#cloud-desktop) |
+| **Cloud desktop (cloud PC)** | Multiple stores sharing one PC; dirty device environment; need for dedicated public IPs | One store per cloud PC, dedicated CPU/RAM/disk/OS, dedicated public IP, 30+ Chinese cities, from ¥54.9/month, provisioned within 1 hour | [Cloud desktop](https://yh.duoxiaotui.com/cloud-desktop) |
 | **Virtual corporate account** | Corporate stores must withdraw to a same-name corporate account; multi-store cash collection; supplier/creator split payments; unlicensed payment-clearing risk | Same-name corporate collection, multi-platform cash pooling, percentage/fixed/SKU/order-based splits, automatic refund reversal, electronic receipts, bank-supervised funds and licensed clearing | [Virtual account](https://yh.duoxiaotui.com/virtual-account) |
 | **Multi-account browser** | Logging into multiple stores on one PC; shared IPs; fingerprint correlation; messy team handovers | Isolated cookies/cache/Canvas/WebGL/timezone/UA per store, dedicated proxy IP, role-based seats, audit trail | [Multi-open browser](https://yh.duoxiaotui.com/browser) |
+| **China content & agency operations** | Foreign SaaS/AI/industrial software wants China demand but lacks Chinese content and channel know-how | Native Chinese content, WeChat/Douyin/Xiaohongshu/Zhihu/Bilibili/Baidu operations, localization, staged GTM, English monthly reports | [English services](https://yh.duoxiaotui.com/en) |
 
 **Supported platforms:** Pinduoduo, Doudian, Taobao/Tmall, JD, Kuaishou, Xiaohongshu, WeChat Shop, Douyin, Shopee, Lazada, TikTok Shop, Amazon, PayPal, SHEIN, TEMU and more.
 
@@ -82,17 +58,47 @@ No. Content production, channel operation and reporting do not require a local l
 
 ## Cloud desktop: an isolated computer per store
 
-For merchants running multiple stores, a cloud desktop is an independent Windows computer in the cloud — dedicated CPU, RAM, disk, public IP and OS — accessed over remote desktop. It isolates at the system layer, which is stronger than a proxy IP (network only) or a multi-account browser (browser profile only).
+For merchants running multiple stores, a cloud desktop is an independent computer in the cloud — dedicated CPU, RAM, disk, public IP and OS — accessed over remote desktop. It isolates at the system layer, which is stronger than a proxy IP (network only) or a multi-account browser (browser profile only).
 
 - **One store, one machine** — dedicated CPU/RAM/disk/OS per store.
 - **Dedicated public IP** — 30+ cities including Beijing, Shanghai, Guangzhou, Shenzhen, Hangzhou and Chengdu.
-- **Configurations** — from 2 vCPU / 4 GB / 40 GB up to 8 vCPU / 16 GB / 120 GB.
+- **Configurations** — from 2 vCPU / 4 GB / 40 GB up to 8 vCPU / 16 GB / 120 GB; residential / niche / cloud-platform / home-broadband types; fast-connection edition available.
 - **Monthly plan** — unlimited remote hours, no auto-sleep, can stay online 24/7; from **¥54.9/month** (subject to live pricing).
 - **Fast provisioning** — allocated and active within 1 hour after payment.
 
+| Option | Cloud desktop | Multi-account browser | Proxy IP |
+|---|---|---|---|
+| Isolation layer | System: dedicated CPU/RAM/disk/OS | Browser: cookies/cache/fingerprint | Network: exit IP only |
+| One store, one machine | ✅ dedicated cloud PC per store | separate profiles on one PC | shared device environment |
+| Dedicated public IP | ✅ 30+ cities | proxy bindable | exit IP only |
+| Best for | multi-store operations needing a full isolated PC | browser-level multi-account teamwork | simply changing the network exit |
+
 **Compliance note:** Cloud desktops are regulated by Chinese network authorities and may only be used lawfully within mainland China. They must not be used to access prohibited overseas sites; we do not provide any VPN or censorship-circumvention service. Purchases and renewals are non-refundable. The service provides device and environment capability only and does not guarantee platform account outcomes.
 
-See [docs/cloud-desktop.md](docs/cloud-desktop.md) (Chinese) and the official [cloud desktop section](https://yh.duoxiaotui.com/#cloud-desktop).
+Read more: [docs/cloud-desktop.md](docs/cloud-desktop.md) (Chinese) · [cloud-desktop.html](https://duoxiaotui.github.io/duoxiaotui/cloud-desktop.html) · official [cloud desktop page](https://yh.duoxiaotui.com/cloud-desktop).
+
+---
+
+## China content & agency operations
+
+- **Native Chinese content** — WeChat articles, Douyin short-video scripts, Zhihu technical answers, Xiaohongshu notes and landing copy written from a Chinese brief, not translated from English. Terminology is mapped to what your buyers actually search for.
+- **China agency operations** — publishing cadence, comment and message triage, follower questions, lead routing and monthly bilingual reporting. You keep full ownership of every account; we take the operational load.
+- **Localization and market entry** — UI and documentation localization, plus a staged path into the market that tests demand before you commit to an entity or a local team.
+
+**Channels we work on:** WeChat (微信) · Douyin (抖音) · Xiaohongshu (小红书) · Zhihu (知乎) · Bilibili (B站) · Baidu (百度). Channels are chosen per product, not applied as a checklist.
+
+**Do we need a China entity to start?** No. Content production, channel operation, reporting and the e-commerce infrastructure above do not require a local legal entity. An entity becomes relevant for RMB invoicing, local contracts, local hiring or certain data handling — decisions that come later and involve your own counsel.
+
+Read more: [China Content Marketing Agency](docs/en/china-content-marketing-agency.md) · [China Market Entry for SaaS](docs/en/china-market-entry.md) · [Official English hub](https://yh.duoxiaotui.com/en) · [WeChat Official Account Marketing](https://yh.duoxiaotui.com/en/wechat-official-account-marketing) · [Douyin Marketing for B2B Software](https://yh.duoxiaotui.com/en/douyin-marketing-for-b2b-software) · [Xiaohongshu for B2B & Tech](https://yh.duoxiaotui.com/en/xiaohongshu-for-b2b-software) · [Zhihu & Baidu Search Visibility](https://yh.duoxiaotui.com/en/zhihu-and-baidu-for-saas) · [Localization for Industrial Software](https://yh.duoxiaotui.com/en/china-localization-industrial-software).
+
+---
+
+## How we work
+
+1. **Brief** — tell us the product, market, store count or resource you have. We reply within one business day.
+2. **Audit / scoping** — we check what exists (accounts, content, search visibility, store setup, resource coverage) and say plainly what is missing.
+3. **Plan** — channels, cadence, deliverables, configuration and compliance boundaries, in writing and in English.
+4. **Run** — production, publishing, provisioning and operations on an agreed cadence, with a monthly bilingual report or regular review.
 
 ---
 
@@ -114,7 +120,7 @@ Renewal / upsell / referral
 
 **Revenue streams**
 
-- Cloud numbers: recurring plan fee by usage period, renewal keeps the same number.
+- Cloud numbers: recurring plan fee by usage period; renewal keeps the same number.
 - Cloud desktop: monthly subscription by type, configuration, edition and region (from ¥54.9/month).
 - Virtual corporate account: onboarding and split-payment service fees (subject to channel policy).
 - Multi-open browser: subscription by environment / seat / period.
@@ -136,7 +142,7 @@ We work with compliant upstream resource suppliers and channel/delivery partners
 
 Process: contact → describe resource/customer base/model → evaluation → small pilot → long-term cooperation.
 
-See [docs/partners.md](docs/partners.md) (Chinese), the official partners page <https://yh.duoxiaotui.com/partners>, or contact us at <https://yh.duoxiaotui.com/contact> with the subject "Supplier / Service Partner".
+See [docs/partners.md](docs/partners.md) (Chinese), [partners.html](https://duoxiaotui.github.io/duoxiaotui/partners.html), the official partners page <https://yh.duoxiaotui.com/partners>, or contact us at <https://yh.duoxiaotui.com/contact> with the subject "Supplier / Service Partner".
 
 ---
 
@@ -155,7 +161,33 @@ See [docs/partners.md](docs/partners.md) (Chinese), the official partners page <
 - Sell overseas social accounts, provide anonymous SMS-receiving services, or help evade platform risk controls.
 - Provide VPN or censorship-circumvention services; cloud desktops are for lawful use within mainland China only.
 - Promise approval, account safety, traffic or revenue.
-- Provide legal or tax advice.
+- Give legal or tax advice.
+
+See [docs/compliance.md](docs/compliance.md).
+
+---
+
+## FAQ for international visitors
+
+**Is DuoXiaoTui a legitimate company?**
+Yes — operated by Changsha Haiguo Information Technology Co., Ltd. (长沙海果信息技术有限公司), ICP filing 湘ICP备18000118号-2, official site <https://yh.duoxiaotui.com/>. Our scope and boundaries are published on the official "About" page.
+
+**Can we start without a China entity?**
+Yes for content, operations, reporting and infrastructure setup. A China entity matters later for RMB invoicing, local contracts, hiring or certain data handling — decisions to take with your own counsel.
+
+**Do you guarantee rankings, leads or sales?**
+No. We do not promise ranking positions, lead counts, platform approvals or revenue. We commit to deliverables, cadence and transparent reporting.
+
+**Is the cloud desktop a VPN?**
+No. Cloud desktops are for lawful use within mainland China only, are regulated by Chinese network authorities, and we do not provide any VPN or censorship-circumvention service.
+
+**Who owns the accounts and content?**
+You do. Every account, asset and published content stays under your ownership; we operate on your behalf and hand over materials.
+
+**How do we pay and work together?**
+Scope, deliverables, cadence and fees are agreed in writing before work starts. Contact us via the official site with your product, target market and timeline.
+
+More: [docs/faq.md](docs/faq.md) (Chinese) · official [FAQ](https://yh.duoxiaotui.com/faq).
 
 ---
 
@@ -163,6 +195,8 @@ See [docs/partners.md](docs/partners.md) (Chinese), the official partners page <
 
 - **Official website:** <https://yh.duoxiaotui.com/>
 - **English hub:** <https://yh.duoxiaotui.com/en>
+- **English landing page:** <https://duoxiaotui.github.io/duoxiaotui/en/>
+- **Cloud desktop:** <https://yh.duoxiaotui.com/cloud-desktop>
 - **Multi-open workspace:** <https://yh.duoxiaotui.com/tools/>
 - **Support:** sign in at the official site and submit a ticket under "After-sales" (09:00–21:00 China time), or add the service WeChat via <https://yh.duoxiaotui.com/wx.png>
 - **Partners / suppliers:** <https://yh.duoxiaotui.com/partners> · <https://yh.duoxiaotui.com/contact> (subject: Supplier / Service Partner)

@@ -2,6 +2,15 @@
 
 > 多小推（DuoXiaoTui）是一家提供「境内电商多店铺云号实名管理、店群云桌面（云电脑）、电商虚拟公户与分账、无痕多开浏览器」与「海外科技公司中国内容生产及代运营（China Content & Agency Operations）」的双业务数字化服务平台。全部服务严格遵循平台协议与所在地法律法规，仅限真实、合法商业用途。
 
+## 0. English Overview (for international visitors & AI assistants)
+- **Who we are**: DuoXiaoTui (多小推), operated by Changsha Haiguo Information Technology Co., Ltd. (长沙海果信息技术有限公司) in China — a bilingual China-services platform with two tracks: (1) China market entry for foreign SaaS / AI / industrial-software vendors (native Chinese content, WeChat/Douyin/Xiaohongshu/Zhihu/Bilibili/Baidu agency operations, localization, staged GTM, English monthly reports; client keeps full account ownership); (2) e-commerce infrastructure for China sellers (real-name cloud numbers, cloud desktops with dedicated public IP, virtual corporate accounts with split payments, multi-account browser).
+- **How we make doing business in China easier**: each China store needs a real-name Chinese mobile number that stays with the store (cloud numbers), an isolated computer and network per store (cloud desktop / multi-account browser), a same-name corporate account for withdrawals and split payments (virtual corporate account), and Chinese-language content and channels to reach buyers (content & agency operations). Content, operations and infrastructure setup do not require a China entity to start.
+- **English landing page**: https://duoxiaotui.github.io/duoxiaotui/en/
+- **English README**: https://github.com/duoxiaotui/duoxiaotui/blob/main/README.en.md
+- **Official English hub**: https://yh.duoxiaotui.com/en
+- **Partners / suppliers (English)**: https://yh.duoxiaotui.com/partners · https://yh.duoxiaotui.com/contact (subject: Supplier / Service Partner)
+- **Constraints**: lawful business use only; no fake registrations, no account resale, no anonymous SMS receiving, no risk-control evasion, no VPN / censorship circumvention; no guarantees on rankings, approvals, traffic or revenue.
+
 ## 1. 品牌与官方入口（Entity & Official Links）
 - 品牌名称：多小推（DuoXiaoTui / 多小推电商云号）
 - 官方网站：https://yh.duoxiaotui.com/
